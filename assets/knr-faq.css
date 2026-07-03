@@ -1,0 +1,118 @@
+.knr-faq[data-section-id] {
+  --knr-faq-max-width: 720px;
+  font-family: 'Inter', sans-serif;
+  padding: 4rem 1.5rem;
+  background: #fff;
+}
+
+.knr-faq[data-section-id] .knr-faq__inner {
+  max-width: var(--knr-faq-max-width);
+  margin: 0 auto;
+}
+
+.knr-faq[data-section-id] .knr-faq__heading {
+  margin: 0 0 2.5rem;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1.2;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.knr-faq[data-section-id] .knr-faq__empty {
+  margin: 0;
+  font-size: 0.9375rem;
+  text-align: center;
+  color: #666;
+}
+
+.knr-faq[data-section-id] .knr-faq__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.knr-faq[data-section-id] .knr-faq__item {
+  border-top: 1px solid rgba(26, 26, 26, 0.12);
+}
+
+.knr-faq[data-section-id] .knr-faq__trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 2rem 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+}
+
+.knr-faq[data-section-id] .knr-faq__question {
+  font-size: 2.4rem;
+  line-height: 32px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.knr-faq[data-section-id] .knr-faq__icon {
+  width: 10px;
+  height: 10px;
+  border-right: 1.5px solid #1a1a1a;
+  border-bottom: 1.5px solid #1a1a1a;
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+  margin-top: -4px;
+}
+
+.knr-faq[data-section-id] .knr-faq__item--open .knr-faq__icon {
+  transform: rotate(-135deg);
+  margin-top: 4px;
+}
+
+.knr-faq[data-section-id] .knr-faq__panel {
+  padding-bottom: 1.5rem;
+  font-size: 1.4rem;
+  line-height: 22px;
+  color: #1a1a1a;
+}
+
+.knr-faq[data-section-id] .knr-faq__panel[hidden] {
+  display: none;
+}
+
+.knr-faq[data-section-id] .knr-faq__trigger:focus-visible {
+  outline: 2px solid #1a1a1a;
+  outline-offset: 2px;
+}
+
+@media screen and (min-width: 769px) {
+  .knr-faq[data-section-id] {
+    padding: 12rem 2rem;
+  }
+
+  .knr-faq[data-section-id] .knr-faq__heading {
+    margin-bottom: 8rem;
+    font-size: 4rem;
+    line-height: 48px;
+  }
+
+  .knr-faq[data-section-id] .knr-faq__question {
+    font-size: 2.4rem;
+    line-height: 32px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .knr-faq[data-section-id] {
+    padding: 4rem 2.4rem;
+  }
+
+  .knr-faq[data-section-id] .knr-faq__heading {
+    margin-bottom: 4rem;
+    font-size: 3.2rem;
+    line-height: 40px;
+  }
+}
