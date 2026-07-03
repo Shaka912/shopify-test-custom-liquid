@@ -287,7 +287,7 @@ One dot is rendered per visible product image for the selected variant. Clicking
 
 ## GitHub
 
-Repository: https://github.com/HyperDev1222/DevShine-test.git
+Repository: https://github.com/Shaka912/shopify-test-custom-liquid
 
 Push theme changes:
 
